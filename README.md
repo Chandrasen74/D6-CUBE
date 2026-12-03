@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/D6-CUBE/  
 **Repository:** https://github.com/Chandrasen74/D6-CUBE
 
+![Demo GIF of D6-CUBE](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of D6-CUBE](screenshot.png)
+
+
+</details>
 
 ## Overview
 `D6-CUBE` is a HTML/CSS/JavaScript project.
